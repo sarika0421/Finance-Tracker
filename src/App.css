@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', system-ui, sans-serif;
+  background: #f7f8fa;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f8fa;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 28px 36px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topbar h2 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.subtitle {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14.5px;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.add-transaction-cta {
+  background-color: #2563eb !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  padding: 8px 18px !important;
+}
+
+.add-transaction-cta:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.theme-toggle {
+  background: #ffffff !important;
+  border: 1px solid #eef0f4 !important;
+  border-radius: 10px !important;
+  color: #6b7280 !important;
+  width: 40px;
+  height: 40px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mainContent {
+    padding: 24px 20px 40px;
+  }
+}
